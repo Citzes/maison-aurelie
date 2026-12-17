@@ -1,0 +1,50 @@
+[
+  {
+    "id": "COL-NOV-LUM",
+    "nombre": "Lumière",
+    "division": "novias",
+    "temporada": "Primavera 2027",
+    "descripcion": "Encajes ligeros, tules de seda y transparencias pensadas para bodas de día.",
+    "activa": true
+  },
+  {
+    "id": "COL-NOV-JAR",
+    "nombre": "Jardin Secret",
+    "division": "novias",
+    "temporada": "Otoño 2026",
+    "descripcion": "Bordados florales, mangas románticas y colas que evocan un jardín francés.",
+    "activa": true
+  },
+  {
+    "id": "COL-XV-ETO",
+    "nombre": "Quinze Étoiles",
+    "division": "quinceaneras",
+    "temporada": "Primavera 2027",
+    "descripcion": "Volúmenes de princesa con pedrería que brilla como un cielo estrellado.",
+    "activa": true
+  },
+  {
+    "id": "COL-XV-ROS",
+    "nombre": "Rose Poudrée",
+    "division": "quinceaneras",
+    "temporada": "Otoño 2026",
+    "descripcion": "Rosas empolvados, organzas iridiscentes y detalles de perla.",
+    "activa": true
+  },
+  {
+    "id": "COL-GAL-NUI",
+    "nombre": "Nuit de Velours",
+    "division": "alta-costura",
+    "temporada": "Invierno 2026",
+    "descripcion": "Terciopelos, crepés y columnas drapeadas para noches de gala.",
+    "activa": true
+  },
+  {
+    "id": "COL-GAL-ROU",
+    "nombre": "Rouge Atelier",
+    "division": "alta-costura",
+    "temporada": "Primavera 2027",
+    "descripcion": "Piezas escultóricas en rojo, plumas y bordado tridimensional.",
+    "activa": true
+  }
+]

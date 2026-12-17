@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "fuente": "Lista local de respaldo derivada de la API de países del Banco Mundial (consultada el 2026-12-06)",
+  "paises": [
+    {
+      "codigo": "MX",
+      "nombre": "México",
+      "region": "América Latina y el Caribe",
+      "capital": "Ciudad de México"
+    },
+    {
+      "codigo": "US",
+      "nombre": "Estados Unidos",
+      "region": "América del Norte",
+      "capital": "Ciudad de Washington"
+    },
+    {
+      "codigo": "CA",
+      "nombre": "Canadá",
+      "region": "América del Norte",
+      "capital": "Ottawa"
+    },
+    {
+      "codigo": "GT",
+      "nombre": "Guatemala",
+      "region": "América Latina y el Caribe",
+      "capital": "Ciudad de Guatemala"
+    },
+    {
+      "codigo": "SV",
+      "nombre": "El Salvador",
+      "region": "América Latina y el Caribe",
+      "capital": "San Salvador"
+    },
+    {
+      "codigo": "HN",
+      "nombre": "Honduras",
+      "region": "América Latina y el Caribe",
+      "capital": "Tegucigalpa"
+    },
+    {
+      "codigo": "NI",
+      "nombre": "Nicaragua",
+      "region": "América Latina y el Caribe",
+      "capital": "Managua"
+    },
+    {
+      "codigo": "CR",
+      "nombre": "Costa Rica",
+      "region": "América Latina y el Caribe",
+      "capital": "San José"
+    },
+    {
+      "codigo": "PA",
+      "nombre": "Panamá",
+      "region": "América Latina y el Caribe",
+      "capital": "Ciudad de Panamá"
+    },
+    {
+      "codigo": "CU",
+      "nombre": "Cuba",
+      "region": "América Latina y el Caribe",
+      "capital": "La Habana"
+    },
+    {
+      "codigo": "DO",
+      "nombre": "República Dominicana",
+      "region": "América Latina y el Caribe",
+      "capital": "Santo Domingo"
+    },
+    {
+      "codigo": "PR",
+      "nombre": "Puerto Rico (US)",
+      "region": "América Latina y el Caribe",
+      "capital": "San Juan"
+    },
+    {
+      "codigo": "CO",
+      "nombre": "Colombia",
+      "region": "América Latina y el Caribe",
+      "capital": "Bogotá"
+    },
+    {
+      "codigo": "VE",
+      "nombre": "Venezuela",
+      "region": "América Latina y el Caribe",
+      "capital": "Caracas"
+    },
+    {
+      "codigo": "EC",
+      "nombre": "Ecuador",
+      "region": "América Latina y el Caribe",
+      "capital": "Quito"
+    },
+    {
+      "codigo": "PE",
+      "nombre": "Perú",
+      "region": "América Latina y el Caribe",
+      "capital": "Lima"
+    },
+    {
+      "codigo": "BO",
+      "nombre": "Bolivia",
+      "region": "América Latina y el Caribe",
+      "capital": "La Paz"
+    },
+    {
+      "codigo": "CL",
+      "nombre": "Chile",
+      "region": "América Latina y el Caribe",
+      "capital": "Santiago"
+    },
+    {
+      "codigo": "AR",
+      "nombre": "Argentina",
+      "region": "América Latina y el Caribe",
+      "capital": "Buenos Aires"
+    },
+    {
+      "codigo": "UY",
+      "nombre": "Uruguay",
+      "region": "América Latina y el Caribe",
+      "capital": "Montevideo"
+    },
+    {
+      "codigo": "PY",
+      "nombre": "Paraguay",
+      "region": "América Latina y el Caribe",
+      "capital": "Asunción"
+    },
+    {
+      "codigo": "BR",
+      "nombre": "Brasil",
+      "region": "América Latina y el Caribe",
+      "capital": "Brasilia"
+    },
+    {
+      "codigo": "ES",
+      "nombre": "España",
+      "region": "Europa y Asia central",
+      "capital": "Madrid"
+    },
+    {
+      "codigo": "FR",
+      "nombre": "Francia",
+      "region": "Europa y Asia central",
+      "capital": "París"
+    },
+    {
+      "codigo": "IT",
+      "nombre": "Italia",
+      "region": "Europa y Asia central",
+      "capital": "Roma"
+    },
+    {
+      "codigo": "DE",
+      "nombre": "Alemania",
+      "region": "Europa y Asia central",
+      "capital": "Berlín"
+    },
+    {
+      "codigo": "GB",
+      "nombre": "Reino Unido",
+      "region": "Europa y Asia central",
+      "capital": "Londres"
+    },
+    {
+      "codigo": "PT",
+      "nombre": "Portugal",
+      "region": "Europa y Asia central",
+      "capital": "Lisboa"
+    },
+    {
+      "codigo": "CH",
+      "nombre": "Suiza",
+      "region": "Europa y Asia central",
+      "capital": "Berna"
+    },
+    {
+      "codigo": "JP",
+      "nombre": "Japón",
+      "region": "Asia oriental y el Pacífico",
+      "capital": "Tokio"
+    }
+  ]
+}

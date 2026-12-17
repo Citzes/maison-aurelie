@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Aurélie · Alta Costura, Novias y Quinceañeras</title>
+  <meta name="description" content="Maison Aurélie es un atelier de alta costura especializado en vestidos de novia, de quinceañera y de gala hechos a medida.">
+  <meta name="theme-color" content="#f8f4ee">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300;400&family=Oranienbaum&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=266">
+  <link rel="stylesheet" href="css/nav.css?v=266">
+  <link rel="stylesheet" href="css/search.css?v=266">
+  <link rel="stylesheet" href="css/hero.css?v=266">
+  <link rel="stylesheet" href="css/tarjeta.css?v=266">
+  <link rel="stylesheet" href="css/inicio.css?v=266">
+  <link rel="stylesheet" href="css/catalogo.css?v=266">
+  <link rel="stylesheet" href="css/colecciones.css?v=266">
+  <link rel="stylesheet" href="css/vistas.css?v=266">
+  <link rel="stylesheet" href="css/cuenta.css?v=266">
+  <link rel="stylesheet" href="css/backstage.css?v=266">
+  <link rel="stylesheet" href="css/botones.css?v=266">
+  <script>
+    var ruta = location.hash.indexOf("#/") === 0 ? location.hash : ((history.state && history.state.ruta) || "");
+    if (ruta.indexOf("#/backstage") !== 0) document.documentElement.classList.add("is-intro");
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido" id="skipLink">Saltar al contenido</a>
+
+  <div class="intro" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__pill">
+      <div class="nav__side nav__side--start">
+        <div class="nav__side-inner">
+          <button type="button" class="nav__button" id="menuToggle" aria-expanded="false" aria-controls="menuPanel">
+            <span class="nav__burger" aria-hidden="true"><i></i><i></i></span>
+            <span class="nav__label">Menú</span>
+          </button>
+          <div class="currency-switch" id="currencySwitch"></div>
+        </div>
+      </div>
+
+      <a href="#/" class="brand" id="navLogo" aria-label="Maison Aurélie, ir al inicio">
+        <span class="brand__name" aria-hidden="true"><span class="brand__word"><i style="--l:0">M</i><i style="--l:1">a</i><i style="--l:2">i</i><i style="--l:3">s</i><i style="--l:4">o</i><i style="--l:5">n</i></span> <span class="brand__word"><i style="--l:6">A</i><i style="--l:7">u</i><i style="--l:8">r</i><i style="--l:9">é</i><i style="--l:10">l</i><i style="--l:11">i</i><i style="--l:12">e</i></span></span>
+      </a>
+
+      <div class="nav__side nav__side--end">
+        <div class="nav__side-inner">
+          <button type="button" class="nav__icon" id="searchToggle" aria-label="Buscar vestidos" aria-expanded="false" aria-controls="searchPanel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          </button>
+          <a href="#/mi-espacio" class="nav__icon" id="profileToggle" aria-label="Mi cuenta: iniciar sesión">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c1.2-3.9 4.1-5.8 7.5-5.8s6.3 1.9 7.5 5.8"/></svg>
+            <span class="nav__badge" id="profileBadge" hidden></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <ul class="currency-menu" id="currencyMenu" aria-label="Otras monedas" hidden></ul>
+    <p class="currency-bubble" id="currencyBubble" role="status"></p>
+  </header>
+
+  <div class="menu" id="menuPanel" hidden>
+    <div class="menu__backdrop" data-menu-close></div>
+    <div class="menu__layer menu__layer--1" aria-hidden="true"></div>
+    <div class="menu__layer menu__layer--2" aria-hidden="true"></div>
+    <nav class="menu__panel" aria-label="Secciones de la maison">
+      <div class="menu__top">
+        <span class="menu__brand" aria-hidden="true">Maison Aurélie</span>
+        <button type="button" class="menu__close" id="menuClose"><span>Cerrar</span><i aria-hidden="true"></i></button>
+      </div>
+      <ul class="menu__list">
+        <li><a href="#/" data-menu-link>Inicio</a></li>
+      </ul>
+      <ul class="menu__list">
+        <li><a href="#/colecciones" data-menu-link>Colecciones</a></li>
+        <li><a href="#/catalogo?division=alta-costura" data-menu-link>Alta costura</a></li>
+        <li><a href="#/catalogo?division=novias" data-menu-link>Novias</a></li>
+        <li><a href="#/catalogo?division=quinceaneras" data-menu-link>Quinceañeras</a></li>
+      </ul>
+      <ul class="menu__list">
+        <li><a href="#/a-medida" data-menu-link>Diseño a medida</a></li>
+        <li><a href="#/asesor" data-menu-link>Asesor de estilo</a></li>
+        <li><a href="#/editorial" data-menu-link>Revista</a></li>
+      </ul>
+      <ul class="menu__list">
+        <li><a href="#/citas" data-menu-link>Citas</a></li>
+        <li><a href="#/mi-espacio" data-menu-link>Mi cuenta</a></li>
+      </ul>
+      <ul class="menu__list menu__list--small">
+        <li><a href="#/maison" data-menu-link>La maison</a></li>
+        <li><a href="#/backstage" data-menu-link>Backstage</a></li>
+      </ul>
+      <p class="menu__nota">Prototipo académico</p>
+    </nav>
+  </div>
+
+  <div class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-label="Buscar vestidos" hidden>
+    <div class="search-panel__bar">
+      <div class="search-panel__field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="visually-hidden" for="searchInput">Buscar por nombre, estilo o categoría</label>
+        <input type="search" id="searchInput" placeholder="Busca un diseño" autocomplete="off">
+      </div>
+      <button type="button" class="menu__close search-panel__close" id="searchClose"><span>Cerrar</span><i aria-hidden="true"></i></button>
+    </div>
+    <div class="search-panel__inner">
+      <p class="search-panel__status" id="searchStatus" role="status"></p>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="load-state" id="loadState" data-state="loading" role="status">
+      <span class="load-state__spinner" aria-hidden="true"></span>
+      <p class="load-state__text" id="loadStateText">Preparando el atelier…</p>
+      <button type="button" class="button button--dark" id="loadRetry" hidden>Reintentar</button>
+    </div>
+
+    <div class="view" data-view="inicio" hidden>
+      <section class="hero" aria-labelledby="heroTitle">
+        <ul class="hero__photos" id="heroPhotos"></ul>
+        <div class="hero__content">
+          <h1 class="hero__title" id="heroTitle" tabindex="-1" data-view-heading>Maison <em>Aurélie</em></h1>
+          <p class="hero__slogan">Momentos extraordinarios merecen vestidos extraordinarios.</p>
+          <div class="hero__actions">
+            <a href="#/catalogo" class="button button--dark">Descubrir catálogo <span aria-hidden="true">→</span></a>
+            <a href="#/asesor" class="button button--glass">Encuentra tu vestido <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="view" data-view="colecciones" hidden></div>
+    <div class="view" data-view="coleccion" hidden></div>
+    <div class="view" data-view="catalogo" hidden></div>
+    <div class="view" data-view="ficha" hidden></div>
+
+    <div class="view" data-view="a-medida" hidden>
+      <section class="pagina medida" aria-labelledby="bespokeTitle">
+        <header class="pagina__cabeza">
+          <p class="pagina__ceja">Diseño a medida</p>
+          <h1 class="pagina__titulo" id="bespokeTitle" tabindex="-1" data-view-heading>Un vestido tan <em>único como tú</em></h1>
+        </header>
+        <div class="estudio">
+
+          <aside class="estudio__panel estudio__opciones panel-vidrio" aria-labelledby="cfgOptionsTitle">
+            <h2 class="estudio__titulo" id="cfgOptionsTitle">Configura tu vestido</h2>
+            <nav class="estudio__pestanas" id="cfgTabs" aria-label="Pasos del diseño"></nav>
+            <form class="medida__form" id="cfgForm" novalidate aria-label="Configuración del vestido"></form>
+            <button type="button" class="button button--claro estudio__siguiente" id="cfgNext"></button>
+          </aside>
+
+          <div class="estudio__escena">
+            <nav class="estudio__riel" id="cfgRail" aria-label="Ir a un paso"></nav>
+            <div class="estudio__modo" id="cfgModo" role="group" aria-label="Vista del vestido" hidden>
+              <button type="button" data-modo="3d" aria-pressed="true">Modelo 3D</button>
+              <button type="button" data-modo="boceto" aria-pressed="false">Boceto</button>
+            </div>
+            <figure class="estudio__figura" aria-labelledby="cfgCaption">
+              <div class="estudio__boceto" id="cfgSketch"></div>
+              <div class="estudio__boceto estudio__dibujo" id="cfgDibujo" hidden></div>
+              <div class="estudio__pedestal" aria-hidden="true"></div>
+              <p class="estudio__girar" aria-hidden="true">Arrastra para girar</p>
+              <figcaption class="estudio__pie" id="cfgCaption"></figcaption>
+            </figure>
+          </div>
+
+          <aside class="estudio__lado">
+            <section class="estudio__panel estudio__look panel-vidrio" aria-labelledby="cfgSummaryTitle">
+              <h2 class="estudio__ceja" id="cfgSummaryTitle">Tu look</h2>
+              <ul class="look" id="cfgLook"></ul>
+              <p class="medida__total"><span>Total</span><strong id="cfgTotal"></strong></p>
+              <h3 class="estudio__ceja">Tu diseño</h3>
+              <ul class="look__checks" id="cfgChecks"></ul>
+              <p class="nota" id="cfgDraftState"></p>
+              <div class="aviso-error" id="cfgErrors" role="alert" tabindex="-1" hidden></div>
+              <div class="medida__acciones">
+                <button type="button" class="button" id="cfgSave">Guardar cotización</button>
+                <a class="button button--claro" id="cfgAppointment" href="#/citas">Solicitar cita <span aria-hidden="true">→</span></a>
+                <button type="button" class="enlace" id="cfgReset">Reiniciar configuración</button>
+              </div>
+            </section>
+            <section class="estudio__panel estudio__recomendados panel-vidrio" aria-labelledby="cfgRecsTitle">
+              <h2 class="estudio__recomendados-titulo" id="cfgRecsTitle"><span aria-hidden="true">✦</span> Recomendados para ti</h2>
+              <ul class="recomendados" id="cfgRecs"></ul>
+            </section>
+          </aside>
+          <a class="medida__movil" id="cfgMobileTotal" href="#cfgSummaryTitle" aria-hidden="true" tabindex="-1"></a>
+        </div>
+      </section>
+      <section class="proceso" aria-labelledby="processTitle">
+        <header class="proceso__cabeza reveal">
+          <p class="pagina__ceja">El proceso</p>
+          <h2 class="pagina__titulo pagina__titulo--chico" id="processTitle">Del boceto a <em>la última prueba</em></h2>
+        </header>
+        <div class="franja" id="processRing" role="region" aria-roledescription="carrusel" aria-label="Vestidos del atelier; arrastra para desplazar" tabindex="0"></div>
+        <ul class="proceso__pasos reveal">
+          <li><h3>Consulta privada</h3><p>Conocemos tu visión, tu evento y tu estilo en nuestro salón.</p></li>
+          <li><h3>Boceto y telas</h3><p>Seleccionamos sedas, encajes y bordados para tu figurín.</p></li>
+          <li><h3>Confección artesanal</h3><p>Más de 300 horas de trabajo a mano y pruebas a tu medida.</p></li>
+        </ul>
+        <a href="#/citas?division=alta-costura" class="button proceso__boton">Agenda tu consulta <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+
+    <div class="view" data-view="asesor" hidden>
+      <section class="pagina asesor" aria-labelledby="advisorTitle">
+        <header class="pagina__cabeza">
+          <p class="pagina__ceja">Asesor de estilo</p>
+          <h1 class="pagina__titulo" id="advisorTitle" tabindex="-1" data-view-heading>Encuentra <em>tu vestido</em></h1>
+        </header>
+        <div class="asesor__layout">
+          <form class="asesor__form panel-vidrio" id="advisorForm" novalidate>
+            <fieldset class="grupo">
+              <legend>Tu evento</legend>
+              <div class="chips" id="advisorEventos"></div>
+            </fieldset>
+            <div class="grupo">
+              <label for="advisorDate">Fecha del evento</label>
+              <input class="campo" type="date" id="advisorDate" name="fechaEvento">
+            </div>
+            <div class="grupo">
+              <label for="advisorBudget">Presupuesto (MXN)</label>
+              <input class="campo" type="number" id="advisorBudget" name="presupuesto" min="1000" step="1000" inputmode="numeric">
+              <input class="rango" type="range" id="advisorBudgetRange" min="15000" max="120000" step="1000" aria-label="Ajustar presupuesto">
+            </div>
+            <fieldset class="grupo">
+              <legend>Siluetas que te gustan</legend>
+              <div class="chips" id="advisorSiluetas"></div>
+            </fieldset>
+            <fieldset class="grupo">
+              <legend>Gama de color</legend>
+              <div class="chips" id="advisorColores"></div>
+            </fieldset>
+            <div class="grupo">
+              <label class="casilla" for="advisorFavorites"><input type="checkbox" id="advisorFavorites" name="usarFavoritos"> Aprender de mis favoritos</label>
+            </div>
+            <p class="aviso-error" id="advisorError" role="alert" hidden></p>
+          </form>
+          <div class="asesor__salida">
+            <p class="estado-linea" id="advisorSummary" role="status" aria-live="polite"></p>
+            <div class="asesor__resultados" id="advisorResults"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="view" data-view="editorial" hidden>
+      <section class="pagina revista" aria-labelledby="editorialTitle">
+        <nav class="pestanas" id="editorialCategories" aria-label="Hojas de la revista"></nav>
+
+        <div class="cuaderno" id="editorialBook">
+          <h1 class="revista__titulo" id="editorialTitle" tabindex="-1" data-view-heading>La revista</h1>
+          <form class="revista__herramientas" id="editorialTools" role="search" aria-label="Buscar en la revista">
+            <label class="visually-hidden" for="editorialSearch">Buscar en la revista</label>
+            <input class="revista__buscar" type="search" id="editorialSearch" name="q" maxlength="80" autocomplete="off" placeholder="Buscar técnica, lugar, etiqueta o tema">
+          </form>
+          <p class="estado-linea" id="editorialStatus" role="status" aria-live="polite"></p>
+          <div class="chips chips--botones revista__momentos" id="editorialMoments" role="group" aria-label="Desfiles por fecha"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="view" data-view="articulo" hidden>
+      <article class="pagina articulo" aria-labelledby="articleTitle">
+        <a href="#/editorial" class="volver" id="articleBack" data-conserva-scroll><span class="volver__flecha" aria-hidden="true"><span>←</span></span><span class="volver__texto">Volver a la revista</span></a>
+        <div id="articleBody"></div>
+        <div id="articleRelated"></div>
+      </article>
+    </div>
+
+    <div class="view" data-view="maison" hidden>
+
+      <section class="pagina maison" aria-labelledby="aboutTitle">
+        <h1 class="maison__titulo" id="aboutTitle" tabindex="-1" data-view-heading>La maison</h1>
+        <div class="maison__cinta" aria-hidden="true">
+          <ul class="maison__pista"><li>Novias</li><li>Quinceañeras</li><li>Alta costura</li><li>Diseño a medida</li><li>Bordado a mano</li><li>Pedrería</li><li>Pruebas privadas</li><li>Ajustes a la medida</li></ul>
+          <ul class="maison__pista"><li>Novias</li><li>Quinceañeras</li><li>Alta costura</li><li>Diseño a medida</li><li>Bordado a mano</li><li>Pedrería</li><li>Pruebas privadas</li><li>Ajustes a la medida</li></ul>
+        </div>
+
+        <div class="maison__intro reveal">
+          <p class="maison__ceja">Sobre Maison Aurélie</p>
+          <div class="maison__texto">
+            <h2 class="maison__frase">Donde el oficio se encuentra con la historia para crear vestidos <em>inolvidables</em>.</h2>
+            <p>Fundada por la diseñadora Aurélie Montserrat, nuestra casa nació de una convicción: un vestido especial debe sentirse como una segunda piel y contar una historia.</p>
+            <p>En el atelier, un equipo de costureras, bordadoras y patronistas trabaja cada pieza con técnicas heredadas de la alta costura: hilvanes a mano, encajes aplicados punto por punto y cristales colocados uno a uno.</p>
+            <p>Seleccionamos sedas italianas, tules franceses y encajes de Calais. Creemos en la calidad sobre la cantidad, por eso aceptamos un número limitado de encargos cada temporada.</p>
+          </div>
+        </div>
+
+        <div class="maison__fotos">
+          <div class="maison__carrete">
+            <figure class="maison__foto maison__foto--1"><img src="img/revista/TEC-02.jpg" alt="Bordadora colocando pedrería sobre tul rosa" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--2"><img src="img/revista/TEC-04.jpg" alt="Prueba de ajuste en la espalda de un vestido de seda" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--3"><img src="img/revista/TEC-01.jpg" alt="Costurera recortando encaje floral" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--4"><img src="img/revista/TEC-05.jpg" alt="Corsetería de un vestido azul noche con varillas" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--5"><img src="img/revista/TEC-03.jpg" alt="Planchado al vapor de un tul plisado" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--6"><img src="img/revista/TEC-06.jpg" alt="Flores de seda modeladas a mano con un pincel caliente" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--1" aria-hidden="true"><img src="img/revista/TEC-02.jpg" alt="" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--2" aria-hidden="true"><img src="img/revista/TEC-04.jpg" alt="" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--3" aria-hidden="true"><img src="img/revista/TEC-01.jpg" alt="" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--4" aria-hidden="true"><img src="img/revista/TEC-05.jpg" alt="" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--5" aria-hidden="true"><img src="img/revista/TEC-03.jpg" alt="" loading="lazy"></figure>
+            <figure class="maison__foto maison__foto--6" aria-hidden="true"><img src="img/revista/TEC-06.jpg" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+
+        <div class="maison__logros reveal">
+          <div class="maison__logros-texto">
+            <h2 class="maison__frase">Guiadas por el detalle, medidas por los vestidos <em>que perduran</em>.</h2>
+            <a class="button" href="#/citas">Agenda tu cita <span aria-hidden="true">→</span></a>
+          </div>
+          <dl class="maison__cifras">
+            <div class="maison__cifra maison__cifra--oscura"><dt>+1,800</dt><dd>vestidos creados en el atelier</dd></div>
+            <div class="maison__cifra"><dt>27</dt><dd>años de oficio en alta costura</dd></div>
+            <div class="maison__cifra"><dt>100%</dt><dd>bordado y terminado a mano</dd></div>
+            <div class="maison__cifra"><dt>3</dt><dd>pruebas privadas por vestido</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="principios" aria-labelledby="philosophyTitle">
+        <header class="pagina__cabeza reveal">
+          <p class="pagina__ceja">Nuestra filosofía</p>
+          <h2 class="pagina__titulo pagina__titulo--chico" id="philosophyTitle">Tres principios, <em>una firma</em></h2>
+        </header>
+        <ul class="principios__lista">
+          <li class="reveal"><h3>Escuchar primero</h3><p>Ningún boceto empieza antes de conocer la historia, el evento y la personalidad de quien llevará el vestido.</p></li>
+          <li class="reveal"><h3>La mano antes que la máquina</h3><p>Hilvanes, bordados y pedrería se trabajan a mano; la tecnología sólo apoya donde mejora la precisión.</p></li>
+          <li class="reveal"><h3>Pocas piezas, para siempre</h3><p>Aceptamos un número limitado de encargos por temporada para que cada vestido reciba el tiempo que merece.</p></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="view" data-view="citas" hidden>
+      <section class="pagina citas" aria-labelledby="contactTitle">
+        <div class="citas__info">
+          <div class="citas__muro" id="citasMuro" aria-hidden="true"></div>
+          <div class="citas__vidrio"><div class="citas__vidrio-contenido">
+          <p class="pagina__ceja">Citas privadas</p>
+          <h1 class="pagina__titulo pagina__titulo--izq" id="contactTitle" tabindex="-1" data-view-heading>Agenda tu <em>cita</em></h1>
+          <dl class="citas__datos">
+            <div><dt>Atelier</dt><dd>Av. Presidente Masaryk 214, Polanco, Ciudad de México</dd></div>
+            <div><dt>Horario</dt><dd>Lunes a sábado, de 10:00 a 18:00. Citas de 60 minutos.</dd></div>
+            <div><dt>Teléfono</dt><dd><a href="tel:+525512345678">+52 55 1234 5678</a></dd></div>
+            <div><dt>Correo</dt><dd><a href="mailto:citas@maisonaurelie.example">citas@maisonaurelie.example</a></dd></div>
+          </dl>
+          </div></div>
+        </div>
+        <form class="citas__form panel-vidrio" id="appointmentForm" novalidate aria-describedby="scheduleRules">
+          <div class="citas__perfil" id="appointmentProfile" hidden>
+            <p class="pagina__ceja">Agendar como</p>
+            <p class="citas__nombre" id="appointmentProfileName"></p>
+            <button type="button" class="enlace" id="appointmentChangeProfile">No soy yo, cerrar sesión</button>
+          </div>
+          <fieldset class="citas__contacto" id="appointmentContact">
+            <legend>Tus datos</legend>
+            <p class="nota">¿Ya tienes cuenta? <button type="button" class="enlace" id="appointmentLogin">Inicia sesión</button></p>
+            <div class="fila">
+              <div class="form-field"><label for="clientName">Nombre completo</label><input class="campo" type="text" id="clientName" name="clientName" autocomplete="name" required minlength="3" maxlength="80"><p class="form-error" aria-live="polite"></p></div>
+              <div class="form-field"><label for="clientEmail">Correo electrónico</label><input class="campo" type="email" id="clientEmail" name="clientEmail" autocomplete="email" required><p class="form-error" aria-live="polite"></p></div>
+            </div>
+            <div class="fila">
+              <div class="form-field"><label for="clientPhone">Teléfono</label><input class="campo" type="tel" id="clientPhone" name="clientPhone" autocomplete="tel" required inputmode="tel" maxlength="30"><p class="form-error" aria-live="polite"></p></div>
+              <div class="form-field"><label for="clientCountry">País de residencia</label><select class="campo" id="clientCountry" name="clientCountry" required aria-describedby="countryStatus"><option value="">Cargando países…</option></select><div class="nota country-status" id="countryStatus" aria-live="polite"></div><p class="form-error" aria-live="polite"></p></div>
+            </div>
+            <p class="nota">Sólo personas adultas.</p>
+          </fieldset>
+          <div class="fila">
+            <div class="form-field"><label for="appointmentService">Servicio</label><select class="campo" id="appointmentService" name="appointmentService" required></select><p class="form-error" aria-live="polite"></p></div>
+            <div class="form-field"><label for="dressType">División</label><select class="campo" id="dressType" name="dressType" required><option value="">Selecciona una opción</option><option value="novias">Novias</option><option value="quinceaneras">Quinceañeras</option><option value="alta-costura">Alta costura</option></select><p class="form-error" aria-live="polite"></p></div>
+          </div>
+          <div class="citas__referencia" id="appointmentReference" hidden></div>
+          <div class="form-field"><label for="appointmentDate">Fecha de la cita</label><input class="campo" type="date" id="appointmentDate" name="appointmentDate" required><p class="nota" id="scheduleRules"></p><p class="form-error" aria-live="polite"></p></div>
+          <fieldset class="form-field horarios" id="slotPicker">
+            <legend>Horario</legend>
+            <div class="horarios__rejilla" id="slotGrid" role="radiogroup" aria-label="Horarios de la fecha elegida"></div>
+            <p class="form-error" id="slotError" aria-live="polite"></p>
+          </fieldset>
+          <div class="form-field"><label for="eventDate">Fecha de tu evento <span class="opcional">(opcional)</span></label><input class="campo" type="date" id="eventDate" name="eventDate"><p class="form-error" aria-live="polite"></p></div>
+          <div class="form-field"><label for="clientMessage">Mensaje <span class="opcional">(opcional)</span></label><textarea class="campo" id="clientMessage" name="clientMessage" rows="3" placeholder="Cuéntanos sobre tu evento, tu estilo o el diseño que te inspiró…" maxlength="800"></textarea><p class="form-error" aria-live="polite"></p></div>
+          <button type="submit" class="button button--completo" id="appointmentSubmit">Solicitar cita <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+    </div>
+
+    <div class="view" data-view="mi-espacio" hidden>
+      <section class="pagina cuenta" aria-labelledby="accountTitle">
+        <header class="pagina__cabeza">
+          <p class="pagina__ceja">Maison Aurélie</p>
+          <h1 class="pagina__titulo" id="accountTitle" tabindex="-1" data-view-heading>Mi cuenta</h1>
+        </header>
+        <div id="accountProfile"></div>
+        <div class="cuenta__barra" id="accountBar" hidden>
+          <nav class="pestanas" id="accountTabs" aria-label="Secciones de mi cuenta"></nav>
+          <p class="cuenta__sesion" id="accountIntro"></p>
+        </div>
+        <div id="accountBody"></div>
+        <aside class="cuenta__lateral" id="accountAside" aria-label="Para ti" hidden></aside>
+      </section>
+    </div>
+
+    <div class="view view--admin" data-view="backstage" hidden>
+      <section class="pagina backstage" aria-labelledby="adminTitle">
+        <header class="backstage__cabeza">
+          <div>
+            <p class="pagina__ceja">Backstage</p>
+            <h1 class="pagina__titulo pagina__titulo--izq" id="adminTitle" tabindex="-1" data-view-heading>Panel de la maison</h1>
+          </div>
+          <a href="#/" class="volver"><span class="volver__flecha" aria-hidden="true"><span>←</span></span><span class="volver__texto">Sitio público</span></a>
+        </header>
+        <nav class="pestanas pestanas--admin" aria-label="Secciones de administración"><ul id="adminTabs"></ul></nav>
+        <div class="admin-panel panel-vidrio" id="adminPanel"></div>
+      </section>
+    </div>
+  </main>
+
+  <dialog class="admin-dialog" id="adminDialog" aria-labelledby="adminDialogTitle">
+    <form id="adminForm" class="admin-form" novalidate>
+      <header class="admin-dialog__header">
+        <h2 id="adminDialogTitle"></h2>
+        <button type="button" class="admin-dialog__close" id="adminDialogClose" aria-label="Cerrar"><i class="filtros__x" aria-hidden="true"></i></button>
+      </header>
+      <div class="admin-form__body" id="adminFormBody"></div>
+      <div class="admin-form__error aviso-error" id="adminFormError" role="alert" tabindex="-1" hidden></div>
+      <footer class="admin-dialog__footer">
+        <button type="button" class="button button--claro" id="adminCancel">Cancelar</button>
+        <button type="submit" class="button" id="adminSave">Guardar</button>
+      </footer>
+    </form>
+  </dialog>
+  <dialog class="admin-dialog admin-dialog--confirm" id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+    <form method="dialog">
+      <h2 id="confirmTitle"></h2>
+      <p id="confirmMessage"></p>
+      <footer class="admin-dialog__footer">
+        <button type="submit" value="cancelar" class="button button--claro" id="confirmCancel">Cancelar</button>
+        <button type="submit" value="aceptar" class="button" id="confirmAccept">Confirmar</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toast" id="statusToast" role="status" aria-live="polite"></div>
+  <p class="visually-hidden" id="routeAnnouncer" aria-live="polite"></p>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

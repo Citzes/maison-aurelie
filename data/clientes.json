@@ -1,0 +1,29 @@
+[
+  {
+    "id": "CLI-001",
+    "nombre": "Valeria Ortiz",
+    "correo": "valeria.ortiz@correo.ejemplo",
+    "telefono": "+52 55 0000 0101",
+    "pais": "MX",
+    "perfil": "Novia, boda en primavera",
+    "favoritos": []
+  },
+  {
+    "id": "CLI-002",
+    "nombre": "Mariana Ruiz",
+    "correo": "mariana.ruiz@correo.ejemplo",
+    "telefono": "+52 33 0000 0202",
+    "pais": "MX",
+    "perfil": "Madre de quinceañera",
+    "favoritos": []
+  },
+  {
+    "id": "CLI-003",
+    "nombre": "Sofía Lemaire",
+    "correo": "sofia.lemaire@correo.ejemplo",
+    "telefono": "+33 1 00 00 03 03",
+    "pais": "FR",
+    "perfil": "Gala, alfombra roja",
+    "favoritos": []
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "COT-0001",
+    "fecha": "2026-11-18T17:20:00",
+    "clienteId": "CLI-002",
+    "configuracion": {
+      "division": "quinceaneras",
+      "prendaBase": null,
+      "silueta": "Ball gown",
+      "tejido": "Satín de seda",
+      "color": "Rosa empolvado",
+      "detalles": [
+        "COMP-CRISTALES",
+        "COMP-TIARA"
+      ],
+      "confeccion": "A medida",
+      "medidas": {
+        "busto": 84,
+        "cintura": 66,
+        "cadera": 92,
+        "estatura": 160
+      }
+    },
+    "desglose": [
+      {
+        "concepto": "Precio base: quinceañera",
+        "monto": 18000
+      },
+      {
+        "concepto": "Tejido: Satín de seda",
+        "monto": 4500
+      },
+      {
+        "concepto": "Aplicación de cristales",
+        "monto": 4500
+      },
+      {
+        "concepto": "Tiara de cristal",
+        "monto": 1800
+      },
+      {
+        "concepto": "Confección a medida",
+        "monto": 5000
+      }
+    ]
+  },
+  {
+    "id": "COT-0002",
+    "fecha": "2026-12-02T12:40:00",
+    "clienteId": "CLI-001",
+    "configuracion": {
+      "division": "novias",
+      "prendaBase": "NOV-01",
+      "silueta": "Princesa",
+      "tejido": "Encaje Chantilly",
+      "color": "Marfil",
+      "detalles": [
+        "COMP-VELO-CAT"
+      ],
+      "confeccion": "Estándar"
+    },
+    "desglose": [
+      {
+        "concepto": "Precio base: Céleste (NOV-01)",
+        "monto": 68000
+      },
+      {
+        "concepto": "Velo catedral",
+        "monto": 3200
+      }
+    ]
+  }
+]

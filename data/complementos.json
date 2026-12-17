@@ -1,0 +1,73 @@
+[
+  {
+    "id": "COMP-TIARA",
+    "nombre": "Tiara de cristal",
+    "precio": 1800,
+    "divisiones": [
+      "novias",
+      "quinceaneras"
+    ]
+  },
+  {
+    "id": "COMP-CRISTALES",
+    "nombre": "Aplicación de cristales",
+    "precio": 4500,
+    "divisiones": [
+      "novias",
+      "quinceaneras",
+      "alta-costura"
+    ]
+  },
+  {
+    "id": "COMP-VELO-CAT",
+    "nombre": "Velo catedral",
+    "precio": 3200,
+    "divisiones": [
+      "novias"
+    ]
+  },
+  {
+    "id": "COMP-VELO-COR",
+    "nombre": "Velo corto de tul",
+    "precio": 1600,
+    "divisiones": [
+      "novias"
+    ]
+  },
+  {
+    "id": "COMP-CAPA",
+    "nombre": "Capa de tul bordada",
+    "precio": 2800,
+    "divisiones": [
+      "novias",
+      "alta-costura"
+    ]
+  },
+  {
+    "id": "COMP-GUANTES",
+    "nombre": "Guantes de satín",
+    "precio": 950,
+    "divisiones": [
+      "quinceaneras",
+      "alta-costura"
+    ]
+  },
+  {
+    "id": "COMP-CRINOLINA",
+    "nombre": "Crinolina adicional",
+    "precio": 1200,
+    "divisiones": [
+      "quinceaneras"
+    ]
+  },
+  {
+    "id": "COMP-CINTURON",
+    "nombre": "Cinturón de pedrería",
+    "precio": 2100,
+    "divisiones": [
+      "novias",
+      "quinceaneras",
+      "alta-costura"
+    ]
+  }
+]

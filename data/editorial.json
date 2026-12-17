@@ -1,0 +1,206 @@
+{
+  "tecnicas": [
+    {
+      "id": "TEC-01",
+      "titulo": "Encaje Chantilly aplicado",
+      "resumen": "Motivos recortados a mano y cosidos punto por punto sobre tul de seda.",
+      "cuerpo": "Cada flor se recorta del paño de encaje y se aplica sobre el tul con puntada invisible, siguiendo la curva del cuerpo para que el dibujo parezca nacer de la piel.",
+      "horas": 120,
+      "dificultad": "Alta",
+      "prendasRelacionadas": [
+        "NOV-01",
+        "NOV-06"
+      ]
+    },
+    {
+      "id": "TEC-02",
+      "titulo": "Bordado de pedrería",
+      "resumen": "Cristales, perlas y canutillos fijados uno a uno con hilo de seda.",
+      "cuerpo": "Sobre bastidor, la bordadora traza el diseño con tiza y fija cada cristal con doble puntada para que resista el movimiento y el baile.",
+      "horas": 200,
+      "dificultad": "Alta",
+      "prendasRelacionadas": [
+        "XV-01",
+        "GAL-06"
+      ]
+    },
+    {
+      "id": "TEC-03",
+      "titulo": "Plisado soleil",
+      "resumen": "Pliegues radiales termofijados que dan movimiento a tules y gasas.",
+      "cuerpo": "La tela se coloca entre moldes de cartón plegado y se fija con vapor; el resultado son pliegues que se abren como rayos de sol al caminar.",
+      "horas": 30,
+      "dificultad": "Media",
+      "prendasRelacionadas": [
+        "NOV-03"
+      ]
+    },
+    {
+      "id": "TEC-04",
+      "titulo": "Drapeado sobre maniquí",
+      "resumen": "El patrón se construye directamente sobre el maniquí, sin papel.",
+      "cuerpo": "El moulage permite estudiar cómo cae el crepé o el satén antes de cortar; cada pliegue se prende con alfileres y luego se traslada al patrón definitivo.",
+      "horas": 45,
+      "dificultad": "Alta",
+      "prendasRelacionadas": [
+        "GAL-01",
+        "GAL-03"
+      ]
+    },
+    {
+      "id": "TEC-05",
+      "titulo": "Corsetería con ballenas",
+      "resumen": "Estructura interna que sostiene el corpiño sin rigidez visible.",
+      "cuerpo": "Ballenas de acero flexible se introducen en canales cosidos al forro, dando soporte a vestidos de gran volumen como los de quince años.",
+      "horas": 40,
+      "dificultad": "Media",
+      "prendasRelacionadas": [
+        "XV-02",
+        "XV-05"
+      ]
+    },
+    {
+      "id": "TEC-06",
+      "titulo": "Flores de tela tridimensionales",
+      "resumen": "Pétalos cortados, teñidos y moldeados con calor uno por uno.",
+      "cuerpo": "Con herramientas de bouillage calentadas se da curvatura a cada pétalo de organza o tul; después se ensamblan en flores que se cosen sobre el vestido.",
+      "horas": 80,
+      "dificultad": "Alta",
+      "prendasRelacionadas": [
+        "NOV-04",
+        "XV-08",
+        "GAL-05"
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "id": "EVT-01",
+      "titulo": "Pasarela Jardin Secret",
+      "resumen": "Presentación de la colección de novias de otoño en el jardín del atelier.",
+      "fecha": "2026-09-20",
+      "lugar": "Atelier Polanco, Ciudad de México",
+      "coleccionId": "COL-NOV-JAR"
+    },
+    {
+      "id": "EVT-02",
+      "titulo": "Noche de terciopelo",
+      "resumen": "Cena privada con la presentación de Nuit de Velours.",
+      "fecha": "2026-11-08",
+      "lugar": "Salón Masaryk, Ciudad de México",
+      "coleccionId": "COL-GAL-NUI"
+    },
+    {
+      "id": "EVT-03",
+      "titulo": "Trunk show Quinze Étoiles",
+      "resumen": "Dos días de pruebas privadas de la nueva colección de quince años.",
+      "fecha": "2027-02-13",
+      "lugar": "Atelier Polanco, Ciudad de México",
+      "coleccionId": "COL-XV-ETO"
+    },
+    {
+      "id": "EVT-04",
+      "titulo": "Défilé Lumière",
+      "resumen": "Desfile de primavera de la colección de novias Lumière.",
+      "fecha": "2027-04-24",
+      "lugar": "Casa Lamm, Ciudad de México",
+      "coleccionId": "COL-NOV-LUM"
+    }
+  ],
+  "articulos": [
+    {
+      "id": "ART-01",
+      "titulo": "Cómo elegir la silueta de tu vestido de novia",
+      "resumen": "Princesa, sirena, columna o línea A: qué aporta cada una.",
+      "cuerpo": "La silueta define la primera impresión del vestido. La línea A favorece a casi todas las figuras; la sirena resalta la cintura y la cadera; la columna aporta sobriedad y movimiento.",
+      "fecha": "2026-08-14",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "novias",
+        "siluetas"
+      ],
+      "prendasRelacionadas": [
+        "NOV-01",
+        "NOV-05",
+        "NOV-02"
+      ]
+    },
+    {
+      "id": "ART-02",
+      "titulo": "Calendario ideal para un vestido a medida",
+      "resumen": "De la primera consulta a la entrega: tiempos reales del atelier.",
+      "cuerpo": "Recomendamos iniciar entre seis y nueve meses antes del evento: un mes para el diseño, de tres a cinco para la confección y al menos dos pruebas con margen para ajustes.",
+      "fecha": "2026-09-02",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "a medida",
+        "planeación"
+      ],
+      "prendasRelacionadas": []
+    },
+    {
+      "id": "ART-03",
+      "titulo": "Tendencias de quince años 2027",
+      "resumen": "Faldas desmontables, tonos empolvados y brillo controlado.",
+      "cuerpo": "Las quinceañeras buscan vestidos que se transformen durante la fiesta: faldas desmontables para el vals y el baile, y pedrería concentrada en el corpiño.",
+      "fecha": "2026-10-10",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "quinceañeras",
+        "tendencias"
+      ],
+      "prendasRelacionadas": [
+        "XV-02",
+        "XV-07",
+        "XV-11"
+      ]
+    },
+    {
+      "id": "ART-04",
+      "titulo": "El cuidado de la seda",
+      "resumen": "Guardado, transporte y limpieza de prendas delicadas.",
+      "cuerpo": "La seda debe guardarse en funda de algodón, lejos de la luz directa y sin plástico. Para la limpieza, confía siempre en especialistas en prendas de ceremonia.",
+      "fecha": "2026-10-28",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "cuidados"
+      ],
+      "prendasRelacionadas": [
+        "GAL-03",
+        "NOV-02"
+      ]
+    },
+    {
+      "id": "ART-05",
+      "titulo": "Rojo: el color de la alfombra",
+      "resumen": "Por qué el rojo sigue dominando las noches de gala.",
+      "cuerpo": "Del carmín al burdeos, el rojo se impone en la alfombra por su contraste con la fotografía nocturna. Nuestra colección Rouge Atelier explora sus matices.",
+      "fecha": "2026-11-15",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "alta costura",
+        "color"
+      ],
+      "prendasRelacionadas": [
+        "GAL-05",
+        "GAL-06",
+        "GAL-07"
+      ]
+    },
+    {
+      "id": "ART-06",
+      "titulo": "Complementos que completan el look",
+      "resumen": "Velos, tiaras y guantes: cuándo sí y cuándo no.",
+      "cuerpo": "Un complemento debe dialogar con el vestido: un velo catedral pide una silueta sencilla; una tiara luce mejor con recogidos y escotes despejados.",
+      "fecha": "2026-11-30",
+      "autor": "Equipo editorial Maison Aurélie",
+      "etiquetas": [
+        "complementos"
+      ],
+      "prendasRelacionadas": [
+        "NOV-06",
+        "XV-01"
+      ]
+    }
+  ]
+}
